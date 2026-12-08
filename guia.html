@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de abordagem MK</title>
+<meta name="claude:search" content="Guia de vendas para prospecção presencial: como testar o atendimento da empresa antes da visita, o roteiro da conversa, o que mostrar do sistema e, para cada empresa da lista, a dor, a frase de abertura, o teste e a oferta. Documento escuro com acentos em verde neon, organizado por nicho.">
+<style>
+/* VOICE: manual de campo do vendedor, direto e prático.
+   IDEA: a pasta que se leva no carro antes de entrar na loja do cliente.
+   PICTURE: a régua do teste (tempo de resposta) como gráfico de abertura.
+   COLOUR and TYPE: mesmo preto e verde neon do painel; Satoshi.
+   LAYOUT: coluna de leitura, índice de nichos, uma ficha por empresa. */
+@font-face{font-family:Satoshi;src:url(fonts/Satoshi-Variable.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:dark;--bg:#070A0A;--ink:#EDF2EF;--mu:#93A19D;--ln:rgba(255,255,255,.1);--neo:#D1FB0C;--amb:#F2B33D;--red:#FF5D5D}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(800px 500px at 10% 0%,rgba(28,74,70,.35),transparent 70%),var(--bg);color:var(--ink);font:16.5px/1.6 Satoshi,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--neo)}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,16px) 80px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hd img{height:24px}
+.back{border:1px solid var(--ln);border-radius:12px;padding:9px 14px;text-decoration:none;color:var(--ink);min-height:42px;display:inline-flex;align-items:center}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:500;margin:36px 0 12px;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,30px);font-weight:500;margin:56px 0 10px;line-height:1.15}
+h3{font-size:19px;font-weight:600;margin:28px 0 6px}
+.lead{font-size:19px;color:#cfd8d4;max-width:64ch}
+p,li{max-width:68ch}
+.mu{color:var(--mu)}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:14px 0;margin-top:22px;border-block:1px solid var(--ln)}
+.toc a{flex:none;border:1px solid var(--ln);border-radius:999px;padding:7px 14px;text-decoration:none;color:var(--ink);font-size:14px}
+@media(min-width:900px){.toc{position:sticky;top:0;background:var(--bg);z-index:5}}
+.ruler{margin:26px 0 8px;border:1px solid var(--ln);border-radius:16px;padding:18px}
+.bar{display:grid;grid-template-columns:1fr 1.4fr 3fr;height:14px;border-radius:7px;overflow:hidden}
+.bar i:nth-child(1){background:var(--neo)}.bar i:nth-child(2){background:var(--amb)}.bar i:nth-child(3){background:linear-gradient(90deg,var(--red),#7a2626)}
+.bl{display:grid;grid-template-columns:1fr 1.4fr 3fr;font-size:13px;margin-top:8px;color:var(--mu)}
+.bl b{display:block;color:var(--ink);font-weight:500}
+ol.steps{padding-left:22px}ol.steps li{margin:8px 0}
+.note{border-left:3px solid var(--amb);padding:4px 0 4px 14px;color:#d9d3c4}
+.co{border:1px solid var(--ln);border-radius:16px;padding:18px 20px;margin:14px 0;background:rgba(255,255,255,.025);break-inside:avoid}
+.co h3{margin:0 0 2px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.co h3 span{font-size:13px;font-weight:500;color:var(--neo);border:1px solid rgba(209,251,12,.35);border-radius:999px;padding:2px 10px}
+.co .ct{font-size:14px;color:var(--mu);margin-bottom:8px}
+.co dl{margin:0;display:grid;grid-template-columns:9.5em 1fr;gap:6px 14px}
+.co dt{color:var(--neo);font-size:13px;padding-top:2px}
+.co dd{margin:0}
+.co dd.q{font-style:italic}
+.co dt.c{color:var(--amb)}
+@media(max-width:600px){.co dl{grid-template-columns:1fr}.co dd{margin-bottom:6px}}
+.gp{border:1px solid rgba(209,251,12,.3);border-radius:16px;padding:16px 20px;background:rgba(209,251,12,.04)}
+.gp p{margin:6px 0}
+@media print{:root{--bg:#fff;--ink:#111;--mu:#555;--ln:#ccc;--neo:#3d4f00}body{background:#fff}.toc,.back{display:none}.co{background:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hd"><img src="logo-mk.svg" alt="MK Company"><a class="back" href="index.html">← Voltar ao painel</a></div>
+
+<h1>Como chegar em cada empresa com prova na mão</h1>
+<p class="lead">A regra é uma só: ninguém entra numa empresa falando de sistema. A gente entra mostrando o que aconteceu quando mandamos mensagem para eles, e depois mostra o sistema resolvendo exatamente aquilo.</p>
+
+<div class="ruler">
+ <div class="bar"><i></i><i></i><i></i></div>
+ <div class="bl"><span><b>Até 5 min</b>bom: elogie e mostre o follow-up</span><span><b>5 a 30 min</b>esfriando</span><span><b>Mais de 30 min ou sem resposta</b>o lead já foi para o concorrente</span></div>
+</div>
+<p class="mu">Régua usada no painel para colorir o tempo de resposta de cada teste.</p>
+
+<nav class="toc" id="toc"><a href="#metodo">Método</a><a href="#teste">Teste</a><a href="#visita">Visita</a><a href="#oferta">O que oferecer</a></nav>
+
+<h2 id="metodo">O caminho de cada empresa</h2>
+<ol class="steps">
+ <li><b>A avaliar.</b> André e Carlos olham a ficha no painel e marcam <i>Vamos</i>, <i>Talvez</i> ou <i>Não vamos</i>, e quem cuida.</li>
+ <li><b>Preparando teste.</b> Fazemos o teste do cliente oculto (abaixo) e tiramos os prints.</li>
+ <li><b>Teste feito.</b> O tempo de resposta e o follow-up ficam anotados no painel. O botão "Copiar resumo do teste" gera a frase pronta.</li>
+ <li><b>Contato feito.</b> Visita pessoal (preferência) ou ligação para marcar.</li>
+ <li><b>Reunião marcada → Proposta → Fechou</b> (ou Perdido, com o motivo nas anotações).</li>
+</ol>
+
+<h2 id="teste">Teste do cliente oculto</h2>
+<p>É o que faz a gente chegar como gente séria: um número, um print e uma hora. Faça antes de qualquer contato.</p>
+<ol class="steps">
+ <li>No painel, abra a empresa e clique em <b>Iniciar conversa</b> em cada número: o WhatsApp abre com a mensagem pronta, personalizada para a empresa, e a hora de envio já fica anotada. Use um número que não seja ligado à MK.</li>
+ <li>Quando responderem, anote a hora da primeira resposta naquele número. Se não responderem, marque "Não responderam".</li>
+ <li>Não responda de volta. Espere 24h e 48h: se eles voltarem a chamar, marque "follow-up". Quase ninguém faz, e é aí que o sistema brilha.</li>
+ <li>Repare: perguntaram seu nome? Ofereceram visita, horário ou próximo passo? Responderam fora do horário?</li>
+ <li>Onde a empresa tem vários números, cada um tem o seu botão: teste todos e compare.</li><li>Depois de 48h, exporte cada conversa (WhatsApp › conversa › Mais › Exportar conversa, sem mídia) e mande os arquivos para o Claude: ele monta a proposta da empresa com os tempos, a conversa e as falhas.</li>
+</ol>
+<p class="note">Não faça pedido, reserva ou agendamento falso, e não mande documento ou receita inventada. Só a pergunta. Na visita, conte que foi você quem mandou: é isso que dá credibilidade.</p>
+
+<h2 id="visita">Roteiro da visita (15 minutos)</h2>
+<ol class="steps">
+ <li><b>Abra com o dado deles.</b> "Mandei mensagem terça às 19h12 perguntando do Onix. A primeira resposta veio 2h40 depois, e ninguém me chamou de novo." Mostre o print.</li>
+ <li><b>Pergunte, não afirme.</b> Use a frase de abertura da ficha. Deixe o dono falar quanto ele acha que perde.</li>
+ <li><b>Mostre o painel da BF Carhaus ao vivo</b> (exemplo ativo do sistema): o lead chegando, a IA atendendo primeiro, a fila de vendedores, o follow-up e a recuperação. Mostre só as telas listadas em "O que mostrar".</li>
+ <li><b>Traga para o negócio dele.</b> "Na BF a fila é por carro; aqui seria por imóvel / por procedimento / por pedido."</li>
+ <li><b>Próximo passo com data.</b> Saia com uma reunião marcada ou com o contato de quem decide, e anote no painel.</li>
+</ol>
+
+<h2 id="oferta">O que o sistema entrega (para falar sem inventar)</h2>
+<div class="gp">
+ <p><b>Um inbox só</b> com WhatsApp oficial e via QR, Direct do Instagram, Messenger e chat do site. O WhatsApp Business do celular continua funcionando.</p>
+ <p><b>IA que atende primeiro</b>: pergunta o interesse e qualifica, e só então passa para o vendedor.</p>
+ <p><b>Funil em Kanban</b> com 8 etapas, temperatura e leitura da IA em cada cartão; <b>Oportunidades</b> com chance de fechar e próximo passo.</p>
+ <p><b>Follow-up automático</b> e <b>Recuperação</b>: lista de ligações para quem sumiu há 15+ dias, com meta por vendedor.</p>
+ <p><b>Equipe</b>: placar por vendedor e por origem. <b>Dinheiro</b>: custo por lead por anúncio (com a conta Meta ligada).</p>
+ <p><b>Instagram</b>: boas-vindas no Direct e mensagem para quem marca a loja no story. Automação de comentários: aguardando publicação do app da Meta, então fale como "em breve".</p>
+ <p class="mu">Regra da Meta: depois de 24h sem resposta do cliente, só um template aprovado reabre a conversa. Não prometa número de vendas, nem prazo da Meta, nem preço sem combinar antes entre vocês.</p>
+</div>
+<p>Além do sistema, a MK pode entrar com <b>site ou landing</b> (estoque, lançamento, cardápio, noivas) e com <b>conteúdo em vídeo</b>. A ficha de cada empresa diz onde isso faz sentido em "Oferta a mais".</p>
+
+<div id="nichos"></div>
+<p class="mu" style="margin-top:40px">Base: 72 empresas de Campo Mourão (três levas) levantadas em 08/12/2026 por pesquisa pública (Google, sites, Instagram). Telefones vieram de fichas públicas: confirme se é WhatsApp antes do teste. Nenhuma empresa foi contatada ainda.</p>
+</div>
+<script src="dados.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const G=window.GRUPOS,E=window.EMPRESAS;
+document.getElementById('toc').insertAdjacentHTML('beforeend',G.map(g=>`<a href="#n-${g.k}">${esc(g.nome)}</a>`).join(''));
+document.getElementById('nichos').innerHTML=G.map(g=>{const es=E.filter(e=>e.g===g.k).sort((a,b)=>(a.prio===b.prio?0:a.prio==='Alta'?-1:1)||(a.top||99)-(b.top||99));
+ return `<h2 id="n-${g.k}">${esc(g.nome)} · ${es.length} empresas</h2>
+ <div class="gp"><p><b>Dor do nicho:</b> ${esc(g.dor)}</p><p><b>O que mostrar:</b> ${esc(g.mostrar)}</p><p><b>Objeção comum:</b> ${esc(g.objecao)}</p></div>
+ ${es.map(e=>`<article class="co"><h3>${esc(e.n)}<span>${esc(e.prio)}${e.top?' · Top '+e.top:''}</span></h3>
+ <div class="ct">${esc(e.nicho)} · ${e.ig?'@'+esc(e.ig):'Instagram não verificado'} · ${esc(e.tel||'telefone não verificado')}</div>
+ <dl><dt>A dor</dt><dd>${esc(e.dor)}</dd><dt>Frase de abertura</dt><dd class="q">${esc(e.gancho)}</dd><dt>Teste antes de ir</dt><dd>${esc(e.teste)}</dd><dt>O que mostrar</dt><dd>${esc(e.mostrar)}</dd>${e.extra?`<dt>Oferta a mais</dt><dd>${esc(e.extra)}</dd>`:''}${e.cuidado?`<dt class="c">Cuidado</dt><dd>${esc(e.cuidado)}</dd>`:''}</dl></article>`).join('')}`}).join('');
+}
+</script>
+</body>
+</html>
