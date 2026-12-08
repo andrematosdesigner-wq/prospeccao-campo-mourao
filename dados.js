@@ -701,3 +701,5 @@ nossolar:"{s}! A promoção de ração do Nosso Lar ainda vale? Vocês entregam?
 window.PADRAO = {
   connect: { dec:"vamos", etapa:"reuniao", reuniao:"2026-12-09T00:00" }
 };
+/* responsáveis de partida (08/12): André e Carlos Gabriel em todas; o prazo de 10 dias conta deste dia */
+(function(){var T=1796765108256;window.EMPRESAS.forEach(function(e){var p=window.PADRAO[e.id]=window.PADRAO[e.id]||{};if(!p.resp){p.resp=["André","Carlos Gabriel"];p.mov=T;p.em=T}})})();
