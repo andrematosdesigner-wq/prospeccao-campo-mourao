@@ -406,7 +406,7 @@ window.EMPRESAS = [
   mostrar:"IA fazendo a triagem (tipo de obra, cômodos, prazo, faixa de valor), agendando a visita técnica, funil por orçamento e follow-up automático do orçamento parado. Mostrar a BF Carhaus ao vivo.",
   teste:"Peça orçamento de câmeras e automação para uma casa em obra. Meça o tempo e veja se cobram depois.",
   extra:"Não tem site: oferecer site com portfólio de obras e formulário que cai direto no funil.",
-  cuidado:"Reunião já marcada para 09/12. Levar o teste do WhatsApp pronto e a proposta montada." },
+  cuidado:"Reunião marcada para 09/12 às 16h. Levar o teste do WhatsApp pronto e a proposta montada." },
 { id:"noschang", n:"Noschang Advocacia Tributária", g:"serv", nicho:"Advocacia tributária", ig:"noschangadvocaciatributaria", tel:"(44) 99815-0060", site:"https://noschangadvocaciatributaria.com/", prio:"Média",
   sinais:"Atendimento 100% online e por WhatsApp; casos urgentes exigem triagem rápida.",
   dor:"Caso urgente misturado com dúvida simples, tudo esperando o advogado.",
@@ -699,7 +699,7 @@ nossolar:"{s}! A promoção de ração do Nosso Lar ainda vale? Vocês entregam?
 
 /* estado inicial de quem já está andando (o painel usa até alguém mexer) */
 window.PADRAO = {
-  connect: { dec:"vamos", etapa:"reuniao", reuniao:"2026-12-09T00:00" }
+  connect: { dec:"vamos", etapa:"reuniao", reuniao:"2026-12-09T16:00" }
 };
 /* responsáveis de partida (08/12): André e Carlos Gabriel em todas; o prazo de 10 dias conta deste dia */
 (function(){var T=1796765108256;window.EMPRESAS.forEach(function(e){var p=window.PADRAO[e.id]=window.PADRAO[e.id]||{};if(!p.resp){p.resp=["André","Carlos Gabriel"];p.mov=T;p.em=T}})})();
